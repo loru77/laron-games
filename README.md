@@ -1,2 +1,12 @@
-# laron-games
-Laron Games — лаунчер для Windows и лобби Steam. Скачать клиент можно в Releases.
+# Laron Games
+
+Лаунчер для Windows и macOS с игровым каталогом и лобби Steam.
+
+[Скачать Laron Games и посмотреть инструкции по установке](https://github.com/loru77/laron-games/releases/latest)
+
+## Football 3
+
+- **Windows** — откройте «Каталог», нажмите **F5**, выберите **Football 3** и нажмите «Установить» или «Обновить».
+- **Mac** — начиная с версии 1.0.2 игра входит в лаунчер. Перезапустите Laron Games с подключением к интернету, откройте «Каталог» и нажмите **Football 3 → Играть**.
+
+[Скачать Football 3 отдельно, посмотреть управление и правила подключения к матчу 5 на 5](https://github.com/loru77/football-3)

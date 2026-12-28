@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="193" height="64" viewBox="0 0 193 64" role="img" aria-label="Скачать ZIP — Полная версия  ·  x64">
+  <defs><linearGradient id="surface" x2="0.35" y2="1">
+    <stop stop-color="#203331"/><stop offset="1" stop-color="#101918"/>
+  </linearGradient></defs>
+  <rect x=".5" y=".5" width="192" height="63" rx="14" fill="url(#surface)" stroke="#3e5b57"/>
+  <g color="#76fadd" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21h21l3 6H13zm0 6v15h21V27m-13 5h5"/></g>
+  <g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+    <text x="52" y="29" font-size="16" font-weight="700" fill="#f9fbf7">Скачать ZIP</text>
+    <text x="52" y="46" font-size="12" font-weight="400" fill="#b4d7d0">Полная версия  ·  x64</text>
+  </g>
+</svg>

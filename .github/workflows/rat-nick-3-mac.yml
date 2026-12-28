@@ -12,72 +12,23 @@ on:
           - macos-15
           - macos-26-intel
           - macos-26
-      target:
-        type: choice
-        description: Release step
-        required: true
-        default: assemble
-        options:
-          - assemble
-          - staged
-          - live
-      digest:
-        description: Approved image SHA-256 for staged and live checks
-        required: false
-        type: string
-      assets:
-        description: Staged DMG, checksum and signed update asset IDs separated by spaces
-        type: string
-        required: false
+          - macos-latest
+          - xcode-27
 permissions:
   contents: read
 jobs:
   mac:
     if: github.actor == github.repository_owner && github.ref == 'refs/heads/main'
-    # GitHub requires push access to read unpublished release assets.
-    # This owner-only dispatch can read the publisher's draft. It never
-    # publishes a release. The credential is not passed to the test process.
-    permissions:
-      contents: write
     runs-on: ${{ inputs.host }}
     timeout-minutes: 18
     steps:
-      - name: Retrieve the binary input for this release
-        if: inputs.target != 'live'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          MODE: ${{ inputs.target }}
-          IDS: ${{ inputs.assets }}
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP"
-          fetch_asset(){
-              [[ "$1" =~ ^[0-9]+$ ]]
-              gh api -H 'Accept: application/octet-stream' "repos/loru77/laron-games/releases/assets/$1" > "$2"
-          }
-          if [[ "$MODE" == assemble ]];then
-              fetch_asset 954685039 laron-input.dmg
-          else
-              read -r image checksum proof <<< "$IDS"
-              fetch_asset "$image" LaronGames-1.0.3-macOS.dmg
-              fetch_asset "$checksum" LaronGames-1.0.3-macOS.dmg.sha256
-              fetch_asset "$proof" Laron-mac.update
-          fi
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
-      - name: Get the exact public game packaging tools
-        if: inputs.target == 'assemble'
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
-        with:
-          repository: loru77/skypier-catalog
-          ref: 6962d1280b505d11a688ac6c372917072b197a96
-          path: GameKit
-          persist-credentials: false
       - name: Verify the launcher and play an installed race
         env:
-          MODE: ${{ inputs.target }}
-          APPROVED: ${{ inputs.digest }}
+          MODE: live
+          APPROVED: dcdfb10c1689824576322381a39258b6771897ef6fd5e8eca4db43e1c750b46a
         run: bash .github/mac/package.sh
       - name: Save QA logs
         if: always()
@@ -89,21 +40,3 @@ jobs:
             Checks/*.log
           retention-days: 4
           if-no-files-found: ignore
-      - name: Save verified macOS image
-        if: inputs.target == 'assemble'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: mac-release
-          path: Release/LaronGames-1.0.3-macOS.dmg*
-          compression-level: 0
-          if-no-files-found: error
-          retention-days: 4
-      - name: Save tested standalone image
-        if: inputs.target == 'assemble'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: rat-nick-3
-          path: Release/RAT-NICK-3-7.1.1-macOS.dmg*
-          compression-level: 0
-          if-no-files-found: error
-          retention-days: 4

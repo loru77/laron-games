@@ -1,0 +1,114 @@
+name: Laron Games 1.1.1 · KALDUN 3
+on:
+  workflow_dispatch:
+    inputs:
+      host:
+        type: choice
+        description: Apple build and test host
+        options: [macos-26-intel, macos-15-intel, macos-15, macos-26]
+        default: macos-26-intel
+        required: true
+      target:
+        type: choice
+        description: Release check
+        options: [assemble, staged, live]
+        default: assemble
+        required: true
+      candidate:
+        description: Verified build run ID for staged checks
+        type: string
+        required: false
+      receipt:
+        description: Public signed update receipt for staged and live checks
+        type: string
+        required: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  mac:
+    if: github.repository == 'loru77/laron-games' && github.actor == github.repository_owner && github.triggering_actor == github.repository_owner && github.ref == 'refs/heads/main'
+    runs-on: ${{ inputs.host }}
+    timeout-minutes: 20
+    env:
+      KIT_SHA256: a44283bc173e421182f2819987bdd733a2deb611314184556b5748542d2bb6ac
+      MODE: ${{ inputs.target }}
+    steps:
+      - name: Fetch and verify the scoped launcher dependency
+        env:
+          PACKAGE_URL: ${{ secrets.LARON_RELEASE_K3_111_BUNDLE }}
+        run: |
+          set -euo pipefail
+          set +x
+          test -z "${RUNNER_DEBUG:-}"
+          cd "$RUNNER_TEMP"
+          /usr/bin/python3 -I - <<'PY'
+          import hashlib, os, sys, urllib.parse, http.client, io, zipfile
+          try:
+              u = urllib.parse.urlsplit(os.environ.pop("PACKAGE_URL"))
+              if u.scheme != 'https' or u.netloc != 'release-assets.githubusercontent.com' or not u.query:
+                  raise ValueError()
+              conn = http.client.HTTPSConnection(u.netloc, timeout=60)
+              conn.request('GET',u.path+'?'+u.query)
+              result = conn.getresponse()
+              raw = result.read(16 * 1024 * 1024)
+              if result.status != 200 or hashlib.sha256(raw).hexdigest() != os.environ["KIT_SHA256"]:
+                  raise ValueError()
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  if any(n.startswith(('/', 'Games/', 'City/', '.git')) or '..' in n or '\\' in n for n in z.namelist()):
+                      raise ValueError()
+                  z.extractall('input')
+          except Exception:
+              sys.exit('Launcher input unavailable, expired or changed')
+          print("PASS private launcher dependency. Uses the public KALDUN 3 binary only.")
+          PY
+      - name: Retrieve verified image for the staged update
+        if: inputs.target == 'staged'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATE: ${{ inputs.candidate }}
+        run: |
+          set -euo pipefail
+          [[ "$CANDIDATE" =~ ^[0-9]+$ ]]
+          gh run download "$CANDIDATE" -R "$GITHUB_REPOSITORY" -n mac-release -D "$RUNNER_TEMP/candidate"
+      - name: Build or verify the release on macOS
+        env:
+          RECEIPT: ${{ inputs.receipt }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/input"
+          log="$RUNNER_TEMP/assembly.log"
+          if [[ "$MODE" == assemble ]];then
+              export TARGET=release
+              recipe=Build/Release.sh
+          else
+              [[ "$RECEIPT" =~ ^LaronGames-mac-1\|1\.1\.1\|[0-9]+\|[0-9a-f]{64}\|[0-9a-f]{40}\|[0-9a-f]{40}\|[A-Za-z0-9+/=]+$ ]]
+              printf '%s' "$RECEIPT" >Build/Approved-Mac.update
+              if [[ "$MODE" == staged ]];then export TARGET=preflight;else export TARGET=verify;fi
+              recipe=Build/Verify.sh
+          fi
+          status=0
+          bash "$recipe" >"$log" 2>&1 || status=$?
+          /usr/bin/python3 -I Finish.py "$MODE" "$log" "$status"
+      - name: Record synthetic UI and test results
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: mac-checks
+          path: |
+            Proof/results.json
+            Proof/launcher.log
+            Proof/CodeHashes.txt
+            Proof/*.png
+          retention-days: 4
+          if-no-files-found: error
+      - name: Package verified launcher
+        if: inputs.target == 'assemble'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: mac-release
+          path: |
+            Verified/LaronGames-1.1.1-macOS.dmg
+            Verified/LaronGames-1.1.1-macOS.dmg.sha256
+          retention-days: 4
+          compression-level: 0
+          if-no-files-found: error

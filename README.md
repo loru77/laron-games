@@ -30,8 +30,14 @@
 
 ## Игры в каталоге
 
-**Bird Game 3** · **[Футбол 3](https://github.com/loru77/football-3)** · **[RAT NICK 3](https://github.com/loru77/skypier-catalog/releases/tag/rat-nick-3-v7.1.1)** · **KALDUN 3**
+**Bird Game 3** · **[Футбол 3](https://github.com/loru77/football-3)** · **[RAT NICK 3](https://github.com/loru77/skypier-catalog/releases/tag/rat-nick-3-v7.2.0)** · **KALDUN 3**
 
-Для участия в гонке RAT NICK 3 дождитесь набора и отправьте `!play` в чат Twitch. Для тренировки без чата есть «Пробный заезд». Если в каталоге всё ещё «Крысиный сплав», обновите эту карточку. Результаты на том же сервере сохраняются.
+### RAT NICK 3
+
+**7.2.0** · [Windows x64, ZIP](https://github.com/loru77/skypier-catalog/releases/download/rat-nick-3-v7.2.0/RAT-NICK-3-7.2.0-Windows.zip) · [macOS, тестовый DMG](https://github.com/loru77/skypier-catalog/releases/download/rat-nick-3-v7.2.0/RAT-NICK-3-7.2.0-Test-macOS.dmg) · [Инструкция и контрольные суммы](https://github.com/loru77/skypier-catalog/releases/tag/rat-nick-3-v7.2.0)
+
+На Windows откройте «Каталог», нажмите **F5** и обновите RAT NICK 3. На Mac скачайте отдельный тестовый образ для Apple Silicon или Intel. Он оставит прежнюю игру в лаунчере без изменений. Запуск на Mac пока не проверен. Без подписи Developer ID и нотариального заверения Apple система может заблокировать приложение.
+
+Создайте лобби и поделитесь кодом с друзьями. Можно играть на одном компьютере или в общей локальной сети. Режим **Steam β** для игры через интернет использует тестовый Spacewar (480). Для участия через Twitch отправьте `!play` в чат во время набора. Для тренировки выберите «Пробный заезд».
 
 [Смотреть эфир loru77 на Twitch](https://www.twitch.tv/loru77)

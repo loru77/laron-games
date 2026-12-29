@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="64" viewBox="0 0 228 64" role="img" aria-label="Скачать для macOS — DMG · Apple Silicon и Intel">
+  <defs><linearGradient id="surface" x2="0.35" y2="1">
+    <stop stop-color="#203331"/><stop offset="1" stop-color="#101918"/>
+  </linearGradient></defs>
+  <rect x=".5" y=".5" width="227" height="63" rx="14" fill="url(#surface)" stroke="#3e5b57"/>
+  <g fill="none" stroke="#76fadd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="14" y="20" width="25" height="18" rx="3"/>
+    <path d="M12 42h29M26.5 24v9m-4-4 4 4 4-4"/>
+  </g>
+  <g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+    <text x="52" y="29" font-size="16" font-weight="700" fill="#f9fbf7">Скачать для macOS</text>
+    <text x="52" y="46" font-size="12" fill="#b4d7d0">DMG  ·  Apple Silicon и Intel</text>
+  </g>
+</svg>

@@ -1,11 +1,13 @@
 # Laron Games
 
 <!-- laron:downloads -->
-[![Скачать установщик Windows x64](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/windows.svg)](https://github.com/loru77/laron-games/releases/latest/download/LaronGames-Setup.exe) [![Скачать полную версию Windows в ZIP](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/zip.svg)](https://github.com/loru77/laron-games/releases/download/v1.7.1/LaronGames-Launcher-1.7.1.zip)
+[![Скачать установщик Windows x64](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/windows.svg)](https://github.com/loru77/laron-games/releases/latest/download/LaronGames-Setup.exe) [![Скачать полную версию Windows в ZIP](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/zip.svg)](https://github.com/loru77/laron-games/releases/download/v1.7.1/LaronGames-Launcher-1.7.1.zip) [![Скачать Laron Games 1.1.4 для macOS в DMG](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/macos.svg)](https://github.com/loru77/laron-games/releases/download/v1.1.4/LaronGames-1.1.4-macOS.dmg)
 
 **[Laron Games 1.7.1](https://github.com/loru77/laron-games/releases/latest) для Windows 10 и 11 x64.** Для первого запуска рекомендуем [установщик](https://github.com/loru77/laron-games/releases/latest/download/LaronGames-Setup.exe) (677 КБ). Он сам загрузит ещё около 69 МБ.
 
 [Полный ZIP для Windows](https://github.com/loru77/laron-games/releases/download/v1.7.1/LaronGames-Launcher-1.7.1.zip) (99 МБ) подходит для установки без сети. Игры скачиваются отдельно.
+
+**[Laron Games 1.1.4 для macOS](https://github.com/loru77/laron-games/releases/tag/v1.1.4)** · [Скачать DMG](https://github.com/loru77/laron-games/releases/download/v1.1.4/LaronGames-1.1.4-macOS.dmg) (124 МБ) · [SHA-256](https://github.com/loru77/laron-games/releases/download/v1.1.4/LaronGames-1.1.4-macOS.dmg.sha256). Это отдельный выпуск для Apple Silicon и Intel. Откройте образ и перенесите Laron Games в «Программы».
 
 **Уже играете на Windows?** С версии 1.5.0 нажмите **«Обновить»** в каталоге под пунктом «Рейтинг». С версии 0.10 можно просто закрыть игру и лаунчер, а затем открыть привычный ярлык с подключением к интернету. [Инструкция для 0.9 и 0.9.1](https://github.com/loru77/laron-games/releases/latest).
 

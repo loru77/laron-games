@@ -34,11 +34,18 @@
 
 ## Игры в каталоге
 
-**Bird Game 3** · **[Футбол 3](https://github.com/loru77/football-3)** · **[RAT NICK 3](https://github.com/loru77/skypier-catalog/releases/tag/rat-nick-3-v7.2.0)** · **KALDUN 3**
+Обновите список клавишей **F5** и выберите **«Установить»** или **«Обновить»** у нужной игры. Для общей комнаты установите одну версию у всех игроков.
+
+| Игра для Windows x64 | Что изменилось |
+|---|---|
+| [RAT NICK 3 · 8.2.0](https://github.com/loru77/skypier-catalog/releases/tag/rat-nick-3-v8.2.0) | Исправлены спорные финиши. После возврата в меню игра освобождает память заезда. |
+| [Футбол 3 · 2.8.0](https://github.com/loru77/football-3/releases/tag/v2.8.0) | Удары с лёта, тренировка с разбором касания и ускоренная отрисовка трибун. |
+| [KALDUN 3 · 1.4.0](https://github.com/loru77/skypier-catalog/releases/tag/kaldun-3-v1.4.0) | Обновлены гавань, маски и заклинания. Снижена нагрузка при отрисовке лобби и моделей. |
+| [Bird Game 3 · 3.12.2](https://github.com/loru77/bird-game-3/releases/tag/v3.12.2) | Следы всех 12 птиц, обновлённые манёвры, сражения и подсказки в лавке. |
 
 ### RAT NICK 3
 
-**7.2.0** · [Windows x64, ZIP](https://github.com/loru77/skypier-catalog/releases/download/rat-nick-3-v7.2.0/RAT-NICK-3-7.2.0-Windows.zip) · [macOS, тестовый DMG](https://github.com/loru77/skypier-catalog/releases/download/rat-nick-3-v7.2.0/RAT-NICK-3-7.2.0-Test-macOS.dmg) · [Инструкция и контрольные суммы](https://github.com/loru77/skypier-catalog/releases/tag/rat-nick-3-v7.2.0)
+[Windows x64 · 8.2.0, ZIP](https://github.com/loru77/skypier-catalog/releases/download/rat-nick-3-v8.2.0/RAT-NICK-3-8.2.0-Windows.zip) · [macOS, тестовый DMG](https://github.com/loru77/skypier-catalog/releases/download/rat-nick-3-v7.2.0/RAT-NICK-3-7.2.0-Test-macOS.dmg) · [Инструкция для Windows](https://github.com/loru77/skypier-catalog/releases/tag/rat-nick-3-v8.2.0)
 
 На Windows откройте «Каталог», нажмите **F5** и обновите RAT NICK 3. На Mac скачайте отдельный тестовый образ для Apple Silicon или Intel. Он оставит прежнюю игру в лаунчере без изменений. Запуск на Mac пока не проверен. Без подписи Developer ID и нотариального заверения Apple система может заблокировать приложение.
 

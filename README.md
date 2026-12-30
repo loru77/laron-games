@@ -1,25 +1,25 @@
 # Laron Games
 
 <!-- laron:downloads -->
-[![Скачать установщик Windows x64](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/windows.svg)](https://github.com/loru77/laron-games/releases/latest/download/LaronGames-Setup.exe) [![Скачать полную версию Windows в ZIP](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/zip.svg)](https://github.com/loru77/laron-games/releases/download/v1.7.1/LaronGames-Launcher-1.7.1.zip) [![Скачать Laron Games 1.1.4 для macOS в DMG](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/macos.svg)](https://github.com/loru77/laron-games/releases/download/v1.1.4/LaronGames-1.1.4-macOS.dmg)
+[![Скачать установщик Windows x64](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/windows.svg)](https://github.com/loru77/laron-games/releases/latest/download/LaronGames-Setup.exe) [![Скачать полную версию Windows в ZIP](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/zip.svg)](https://github.com/loru77/laron-games/releases/download/v1.8.1/LaronGames-Launcher-1.8.1.zip) [![Скачать Laron Games 1.1.4 для macOS в DMG](https://raw.githubusercontent.com/loru77/laron-games/main/.github/download/macos.svg)](https://github.com/loru77/laron-games/releases/download/v1.1.4/LaronGames-1.1.4-macOS.dmg)
 
-**[Laron Games 1.7.1](https://github.com/loru77/laron-games/releases/latest) для Windows 10 и 11 x64.** Для первого запуска рекомендуем [установщик](https://github.com/loru77/laron-games/releases/latest/download/LaronGames-Setup.exe) (677 КБ). Он сам загрузит ещё около 69 МБ.
+**[Laron Games 1.8.1](https://github.com/loru77/laron-games/releases/latest) для Windows 10 и 11 x64.** Для первого запуска рекомендуем [установщик](https://github.com/loru77/laron-games/releases/latest/download/LaronGames-Setup.exe) (693 КБ). Он сам загрузит ещё около 150 МБ.
 
-[Полный ZIP для Windows](https://github.com/loru77/laron-games/releases/download/v1.7.1/LaronGames-Launcher-1.7.1.zip) (99 МБ) подходит для установки без сети. Игры скачиваются отдельно.
+[Полный ZIP для Windows](https://github.com/loru77/laron-games/releases/download/v1.8.1/LaronGames-Launcher-1.8.1.zip) (179 МБ) подходит для установки без сети. Игры скачиваются отдельно.
 
 **[Laron Games 1.1.4 для macOS](https://github.com/loru77/laron-games/releases/tag/v1.1.4)** · [Скачать DMG](https://github.com/loru77/laron-games/releases/download/v1.1.4/LaronGames-1.1.4-macOS.dmg) (124 МБ) · [SHA-256](https://github.com/loru77/laron-games/releases/download/v1.1.4/LaronGames-1.1.4-macOS.dmg.sha256). Это отдельный выпуск для Apple Silicon и Intel. Откройте образ и перенесите Laron Games в «Программы».
 
 **Уже играете на Windows?** С версии 1.5.0 нажмите **«Обновить»** в каталоге под пунктом «Рейтинг». С версии 0.10 можно просто закрыть игру и лаунчер, а затем открыть привычный ярлык с подключением к интернету. [Инструкция для 0.9 и 0.9.1](https://github.com/loru77/laron-games/releases/latest).
 
-**В версии 1.7.1** полный выход доступен через значок рядом с часами. В режиме F8 подсказка возврата появляется внутри мини-окна. Нажмите **C** в «Мире крыс», чтобы выбрать причёску и настроить цвет шерсти.
+**В версии 1.8.1** нажмите **F3** для «Сырного налёта», **P** для «Мегаполиса» и **C** в городе для редактора крысы. В каталоге нажмите **F5**, чтобы увидеть обновления игр.
 
-**RatLine в «Мире крыс»** · **I** ведёт на большой каток. Уже на льду нажмите **E**. Для броска наведите мышь и нажмите **ЛКМ**, для паса — **ПКМ**. **Пробел** выбивает шайбу у соперника, **Q** даёт короткий рывок. Для матча с друзьями обновитесь вместе и создайте лобби с кодом `SKY12-`.
+**RatLine в «Мире крыс»** · **I** ведёт на большой каток. Уже на льду нажмите **E**. Для броска наведите мышь и нажмите **ЛКМ**, для паса — **ПКМ**. **Пробел** выбивает шайбу у соперника, **Q** даёт короткий рывок. Для матча с друзьями обновитесь вместе и создайте лобби с кодом `SKY16-`.
 
 ## Последние выпуски
 
+- [1.8.1](https://github.com/loru77/laron-games/releases/tag/v1.8.1) — Мегаполис, Сырный налёт и редактор
 - [1.7.1](https://github.com/loru77/laron-games/releases/tag/v1.7.1) — Выход из трея, мини-окно и новые причёски
 - [1.7.0](https://github.com/loru77/laron-games/releases/tag/v1.7.0) — RatLine, трюки и граффити
-- [1.6.0](https://github.com/loru77/laron-games/releases/tag/v1.6.0) — Хоккей, коньки и новогодняя площадь
 
 [Все выпуски и контрольные суммы](https://github.com/loru77/laron-games/releases)
 <!-- /laron:downloads -->
